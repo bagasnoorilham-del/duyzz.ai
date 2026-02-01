@@ -1,0 +1,2 @@
+# duyzz.ai
+developer : bagasnoorilham
